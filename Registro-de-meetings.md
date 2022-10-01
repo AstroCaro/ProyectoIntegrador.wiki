@@ -1,5 +1,5 @@
 # Daily meeting 12/09
-Objetivo: Listar las ideas para el proyecto
+**Objetivo: Listar las ideas para el proyecto**
 1. Página para difusión de un libro
 2. Wiki de recetas
 3. Sitio Web de un cine
@@ -11,9 +11,9 @@ Objetivo: Listar las ideas para el proyecto
 
 ***
 # Daily meeting 25/09
-Objetivo: Comenzar a completar el documento IEEE 830. Definir roles de los integrantes del grupo.
+**Objetivo: Comenzar a completar el documento IEEE 830. Definir roles de los integrantes del grupo.**
 
 ***
 
 # Daily meeting 01/09
-Objetivo: Definir las historias de usuarios. Diseñar mapa de sitio.
+**Objetivo: Definir las historias de usuarios. Diseñar mapa de sitio.**
