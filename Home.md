@@ -1,1 +1,1 @@
-Welcome to the ProyectoIntegrador wiki!
+# ¡Bienvenid@s a la wiki del proyecto ***Hotel Poney Pisador***!
